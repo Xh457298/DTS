@@ -1,0 +1,230 @@
+Loading data...
+Total interactions: 15140
+Building interaction graph...
+Learning embeddings using Node2Vec...
+Loading pre-trained Node2Vec model...
+Generating positive and negative samples...
+
+Epoch 1 | Loss: 99.6432
+Train: AUC=0.9494, ACC=0.8698, F1=0.8670, Prec=0.8837, Rec=0.8510
+Val:   AUC=0.9949, ACC=0.9757, F1=0.9760, Prec=0.9740, Rec=0.9780
+Loading data...
+Total interactions: 15140
+Building interaction graph...
+Learning embeddings using Node2Vec...
+Loading pre-trained Node2Vec model...
+Generating positive and negative samples...
+
+Epoch 1 | Loss: 91.1526
+Train: AUC=0.9586, ACC=0.8801, F1=0.8768, Prec=0.8987, Rec=0.8560
+Val:   AUC=0.9937, ACC=0.9695, F1=0.9704, Prec=0.9514, Rec=0.9902
+✅ Saved new best model to ./best_model/best_model_by_AUC.pth
+
+Epoch 2 | Loss: 21.3588
+Train: AUC=0.9965, ACC=0.9798, F1=0.9799, Prec=0.9738, Rec=0.9860
+Val:   AUC=0.9956, ACC=0.9810, F1=0.9814, Prec=0.9751, Rec=0.9878
+✅ Saved new best model to ./best_model/best_model_by_AUC.pth
+
+Epoch 3 | Loss: 14.2236
+Train: AUC=0.9981, ACC=0.9877, F1=0.9877, Prec=0.9837, Rec=0.9918
+Val:   AUC=0.9959, ACC=0.9843, F1=0.9846, Prec=0.9814, Rec=0.9878
+✅ Saved new best model to ./best_model/best_model_by_AUC.pth
+
+Epoch 4 | Loss: 10.9270
+Train: AUC=0.9988, ACC=0.9902, F1=0.9902, Prec=0.9875, Rec=0.9929
+Val:   AUC=0.9961, ACC=0.9851, F1=0.9855, Prec=0.9730, Rec=0.9984
+✅ Saved new best model to ./best_model/best_model_by_AUC.pth
+
+Epoch 5 | Loss: 7.5535
+Train: AUC=0.9992, ACC=0.9938, F1=0.9938, Prec=0.9913, Rec=0.9962
+Val:   AUC=0.9968, ACC=0.9851, F1=0.9855, Prec=0.9730, Rec=0.9984
+✅ Saved new best model to ./best_model/best_model_by_AUC.pth
+
+Epoch 6 | Loss: 9.0001
+Train: AUC=0.9993, ACC=0.9921, F1=0.9921, Prec=0.9903, Rec=0.9939
+Val:   AUC=0.9959, ACC=0.9868, F1=0.9871, Prec=0.9761, Rec=0.9984
+
+Epoch 7 | Loss: 6.9305
+Train: AUC=0.9993, ACC=0.9942, F1=0.9942, Prec=0.9927, Rec=0.9958
+Val:   AUC=0.9958, ACC=0.9843, F1=0.9847, Prec=0.9730, Rec=0.9967
+
+Epoch 8 | Loss: 6.3854
+Train: AUC=0.9995, ACC=0.9939, F1=0.9939, Prec=0.9925, Rec=0.9954
+Val:   AUC=0.9950, ACC=0.9864, F1=0.9867, Prec=0.9784, Rec=0.9951
+
+Epoch 9 | Loss: 7.4169
+Train: AUC=0.9994, ACC=0.9928, F1=0.9928, Prec=0.9913, Rec=0.9943
+Val:   AUC=0.9962, ACC=0.9880, F1=0.9882, Prec=0.9831, Rec=0.9935
+
+Epoch 10 | Loss: 5.2776
+Train: AUC=0.9996, ACC=0.9955, F1=0.9955, Prec=0.9941, Rec=0.9969
+Val:   AUC=0.9956, ACC=0.9851, F1=0.9855, Prec=0.9753, Rec=0.9959
+
+Epoch 11 | Loss: 5.7986
+Train: AUC=0.9997, ACC=0.9945, F1=0.9945, Prec=0.9928, Rec=0.9961
+Val:   AUC=0.9957, ACC=0.9864, F1=0.9866, Prec=0.9822, Rec=0.9910
+
+Epoch 12 | Loss: 5.1736
+Train: AUC=0.9996, ACC=0.9953, F1=0.9953, Prec=0.9938, Rec=0.9969
+Val:   AUC=0.9959, ACC=0.9872, F1=0.9874, Prec=0.9830, Rec=0.9919
+
+Epoch 13 | Loss: 5.1410
+Train: AUC=0.9997, ACC=0.9956, F1=0.9956, Prec=0.9949, Rec=0.9963
+Val:   AUC=0.9959, ACC=0.9864, F1=0.9867, Prec=0.9776, Rec=0.9959
+
+Epoch 14 | Loss: 4.9470
+Train: AUC=0.9996, ACC=0.9958, F1=0.9958, Prec=0.9948, Rec=0.9968
+Val:   AUC=0.9950, ACC=0.9851, F1=0.9854, Prec=0.9838, Rec=0.9870
+
+Epoch 15 | Loss: 4.8019
+Train: AUC=0.9997, ACC=0.9958, F1=0.9958, Prec=0.9946, Rec=0.9971
+Val:   AUC=0.9959, ACC=0.9880, F1=0.9883, Prec=0.9807, Rec=0.9959
+
+Epoch 16 | Loss: 4.1861
+Train: AUC=0.9998, ACC=0.9961, F1=0.9961, Prec=0.9952, Rec=0.9971
+Val:   AUC=0.9960, ACC=0.9880, F1=0.9883, Prec=0.9807, Rec=0.9959
+
+Epoch 17 | Loss: 3.4488
+Train: AUC=0.9999, ACC=0.9970, F1=0.9970, Prec=0.9961, Rec=0.9980
+Val:   AUC=0.9963, ACC=0.9868, F1=0.9871, Prec=0.9761, Rec=0.9984
+
+Epoch 18 | Loss: 5.0695
+Train: AUC=0.9997, ACC=0.9951, F1=0.9951, Prec=0.9940, Rec=0.9961
+Val:   AUC=0.9948, ACC=0.9876, F1=0.9879, Prec=0.9792, Rec=0.9967
+
+Epoch 19 | Loss: 4.5865
+Train: AUC=0.9998, ACC=0.9959, F1=0.9959, Prec=0.9948, Rec=0.9971
+Val:   AUC=0.9966, ACC=0.9856, F1=0.9859, Prec=0.9745, Rec=0.9976
+
+Epoch 20 | Loss: 3.3844
+Train: AUC=0.9999, ACC=0.9971, F1=0.9971, Prec=0.9961, Rec=0.9981
+Val:   AUC=0.9956, ACC=0.9872, F1=0.9875, Prec=0.9754, Rec=1.0000
+
+Epoch 21 | Loss: 3.4529
+Train: AUC=0.9999, ACC=0.9971, F1=0.9971, Prec=0.9963, Rec=0.9979
+Val:   AUC=0.9957, ACC=0.9856, F1=0.9859, Prec=0.9738, Rec=0.9984
+
+Epoch 22 | Loss: 4.0588
+Train: AUC=0.9998, ACC=0.9955, F1=0.9955, Prec=0.9948, Rec=0.9962
+Val:   AUC=0.9951, ACC=0.9868, F1=0.9871, Prec=0.9784, Rec=0.9959
+
+Epoch 23 | Loss: 3.1941
+Train: AUC=0.9999, ACC=0.9969, F1=0.9969, Prec=0.9960, Rec=0.9978
+Val:   AUC=0.9955, ACC=0.9872, F1=0.9875, Prec=0.9799, Rec=0.9951
+
+Epoch 24 | Loss: 3.6980
+Train: AUC=0.9998, ACC=0.9968, F1=0.9968, Prec=0.9961, Rec=0.9975
+Val:   AUC=0.9955, ACC=0.9856, F1=0.9859, Prec=0.9738, Rec=0.9984
+
+Epoch 25 | Loss: 2.4810
+Train: AUC=1.0000, ACC=0.9975, F1=0.9975, Prec=0.9968, Rec=0.9982
+Val:   AUC=0.9947, ACC=0.9843, F1=0.9846, Prec=0.9783, Rec=0.9910
+
+Epoch 26 | Loss: 3.7185
+Train: AUC=0.9999, ACC=0.9965, F1=0.9965, Prec=0.9957, Rec=0.9972
+Val:   AUC=0.9958, ACC=0.9835, F1=0.9839, Prec=0.9692, Rec=0.9992
+
+Epoch 27 | Loss: 3.1210
+Train: AUC=0.9999, ACC=0.9971, F1=0.9971, Prec=0.9962, Rec=0.9980
+Val:   AUC=0.9938, ACC=0.9831, F1=0.9836, Prec=0.9677, Rec=1.0000
+
+Epoch 28 | Loss: 3.2921
+Train: AUC=0.9999, ACC=0.9973, F1=0.9973, Prec=0.9968, Rec=0.9978
+Val:   AUC=0.9954, ACC=0.9843, F1=0.9847, Prec=0.9722, Rec=0.9976
+
+Epoch 29 | Loss: 3.2772
+Train: AUC=0.9999, ACC=0.9966, F1=0.9966, Prec=0.9960, Rec=0.9971
+Val:   AUC=0.9952, ACC=0.9864, F1=0.9867, Prec=0.9746, Rec=0.9992
+
+Epoch 30 | Loss: 4.0495
+Train: AUC=0.9998, ACC=0.9967, F1=0.9966, Prec=0.9957, Rec=0.9976
+Val:   AUC=0.9963, ACC=0.9884, F1=0.9887, Prec=0.9808, Rec=0.9967
+
+Epoch 31 | Loss: 3.1215
+Train: AUC=0.9999, ACC=0.9969, F1=0.9969, Prec=0.9961, Rec=0.9977
+Val:   AUC=0.9957, ACC=0.9893, F1=0.9895, Prec=0.9847, Rec=0.9943
+
+Epoch 32 | Loss: 2.9071
+Train: AUC=0.9999, ACC=0.9973, F1=0.9973, Prec=0.9969, Rec=0.9977
+Val:   AUC=0.9963, ACC=0.9889, F1=0.9891, Prec=0.9792, Rec=0.9992
+
+Epoch 33 | Loss: 3.1099
+Train: AUC=0.9999, ACC=0.9967, F1=0.9967, Prec=0.9959, Rec=0.9976
+Val:   AUC=0.9961, ACC=0.9880, F1=0.9883, Prec=0.9792, Rec=0.9976
+
+Epoch 34 | Loss: 2.6505
+Train: AUC=0.9999, ACC=0.9974, F1=0.9974, Prec=0.9969, Rec=0.9980
+Val:   AUC=0.9962, ACC=0.9876, F1=0.9879, Prec=0.9800, Rec=0.9959
+
+Epoch 35 | Loss: 2.4714
+Train: AUC=0.9999, ACC=0.9979, F1=0.9979, Prec=0.9972, Rec=0.9985
+Val:   AUC=0.9967, ACC=0.9872, F1=0.9875, Prec=0.9776, Rec=0.9976
+
+Epoch 36 | Loss: 2.4517
+Train: AUC=0.9999, ACC=0.9978, F1=0.9977, Prec=0.9970, Rec=0.9985
+Val:   AUC=0.9952, ACC=0.9864, F1=0.9867, Prec=0.9791, Rec=0.9943
+
+Epoch 37 | Loss: 2.8578
+Train: AUC=0.9999, ACC=0.9974, F1=0.9974, Prec=0.9971, Rec=0.9978
+Val:   AUC=0.9954, ACC=0.9851, F1=0.9855, Prec=0.9737, Rec=0.9976
+
+Epoch 38 | Loss: 2.8171
+Train: AUC=1.0000, ACC=0.9970, F1=0.9970, Prec=0.9963, Rec=0.9977
+Val:   AUC=0.9964, ACC=0.9893, F1=0.9895, Prec=0.9839, Rec=0.9951
+
+Epoch 39 | Loss: 1.9852
+Train: AUC=1.0000, ACC=0.9980, F1=0.9980, Prec=0.9974, Rec=0.9986
+Val:   AUC=0.9959, ACC=0.9860, F1=0.9863, Prec=0.9768, Rec=0.9959
+
+Epoch 40 | Loss: 2.5513
+Train: AUC=1.0000, ACC=0.9972, F1=0.9972, Prec=0.9964, Rec=0.9979
+Val:   AUC=0.9957, ACC=0.9856, F1=0.9858, Prec=0.9783, Rec=0.9935
+
+Epoch 41 | Loss: 3.0174
+Train: AUC=0.9999, ACC=0.9969, F1=0.9969, Prec=0.9965, Rec=0.9972
+Val:   AUC=0.9963, ACC=0.9884, F1=0.9887, Prec=0.9823, Rec=0.9951
+
+Epoch 42 | Loss: 3.2215
+Train: AUC=0.9999, ACC=0.9971, F1=0.9971, Prec=0.9962, Rec=0.9979
+Val:   AUC=0.9965, ACC=0.9880, F1=0.9882, Prec=0.9831, Rec=0.9935
+
+Epoch 43 | Loss: 1.6501
+Train: AUC=1.0000, ACC=0.9982, F1=0.9982, Prec=0.9978, Rec=0.9985
+Val:   AUC=0.9960, ACC=0.9889, F1=0.9891, Prec=0.9831, Rec=0.9951
+
+Epoch 44 | Loss: 2.0055
+Train: AUC=1.0000, ACC=0.9982, F1=0.9982, Prec=0.9975, Rec=0.9989
+Val:   AUC=0.9958, ACC=0.9847, F1=0.9851, Prec=0.9715, Rec=0.9992
+
+Epoch 45 | Loss: 2.0823
+Train: AUC=1.0000, ACC=0.9979, F1=0.9979, Prec=0.9971, Rec=0.9988
+Val:   AUC=0.9963, ACC=0.9880, F1=0.9883, Prec=0.9800, Rec=0.9967
+
+Epoch 46 | Loss: 1.8226
+Train: AUC=1.0000, ACC=0.9981, F1=0.9981, Prec=0.9973, Rec=0.9988
+Val:   AUC=0.9957, ACC=0.9868, F1=0.9871, Prec=0.9784, Rec=0.9959
+
+Epoch 47 | Loss: 3.0776
+Train: AUC=0.9999, ACC=0.9974, F1=0.9974, Prec=0.9965, Rec=0.9983
+Val:   AUC=0.9958, ACC=0.9889, F1=0.9891, Prec=0.9800, Rec=0.9984
+
+Epoch 48 | Loss: 1.9840
+Train: AUC=1.0000, ACC=0.9980, F1=0.9980, Prec=0.9973, Rec=0.9987
+Val:   AUC=0.9958, ACC=0.9876, F1=0.9879, Prec=0.9800, Rec=0.9959
+
+Epoch 49 | Loss: 2.0782
+Train: AUC=1.0000, ACC=0.9979, F1=0.9979, Prec=0.9975, Rec=0.9983
+Val:   AUC=0.9964, ACC=0.9889, F1=0.9891, Prec=0.9823, Rec=0.9959
+
+Epoch 50 | Loss: 2.1712
+Train: AUC=1.0000, ACC=0.9980, F1=0.9980, Prec=0.9973, Rec=0.9987
+Val:   AUC=0.9958, ACC=0.9897, F1=0.9899, Prec=0.9823, Rec=0.9976
+
+Testing the best model...
+
+Test Results:
+AUC: 0.9980
+Accuracy: 0.9871
+F1 Score: 0.9873
+Precision: 0.9802
+Recall: 0.9944
